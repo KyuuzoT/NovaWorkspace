@@ -2,7 +2,7 @@
 using System.Data;
 using System.Windows;
 
-namespace NovaWorkspace.Core
+namespace NovaWorkspace.UserInterface
 {
     /// <summary>
     /// Interaction logic for App.xaml
