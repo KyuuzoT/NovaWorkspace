@@ -1,13 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.14.36915.13
+# Visual Studio Version 18
+VisualStudioVersion = 18.11.12306.390 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NovaWorkspace.Core", "src\Core\NovaWorkspace.Core.csproj", "{8CF43889-C67E-4449-90B2-A83D3CA6218B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NovaWorkspace.Infrastructure", "src\Infrastructure\NovaWorkspace.Infrastructure.csproj", "{7CF14BAD-1C21-4462-8761-E50F989C3495}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NovaWorkspace.Application", "src\Application\NovaWorkspace.Application.csproj", "{9E5AD86E-2EAA-4A74-89B5-143AC04A7ADF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NovaWorkspace.App", "src\Application\NovaWorkspace.App.csproj", "{9E5AD86E-2EAA-4A74-89B5-143AC04A7ADF}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NovaWorkspace.UserInterface", "src\UserInterface\NovaWorkspace.UserInterface.csproj", "{9A27F8EE-729A-4B6F-A4F9-F038B0EC5751}"
 EndProject
