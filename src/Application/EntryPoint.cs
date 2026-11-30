@@ -1,6 +1,6 @@
 using Microsoft.Extensions.DependencyInjection;
 
-namespace NovaWorkspace.Application
+namespace NovaWorkspace.App
 {
     public static class EntryPoint
     {
